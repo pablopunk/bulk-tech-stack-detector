@@ -1,0 +1,32 @@
+{
+  "title": "Bulk Website Tech Stack Detector",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Websites",
+      "type": "array",
+      "description": "Websites or page URLs to analyze, one per line. A bare domain like example.com is opened as https://example.com. Leave empty to run the 3 example URLs.",
+      "editor": "stringList",
+      "prefill": [
+        "https://wordpress.org",
+        "https://www.allbirds.com",
+        "https://nextjs.org"
+      ],
+      "default": [
+        "https://wordpress.org",
+        "https://www.allbirds.com",
+        "https://nextjs.org"
+      ]
+    },
+    "minConfidence": {
+      "title": "Minimum confidence",
+      "type": "integer",
+      "description": "Hide technologies detected with lower confidence (0-100). 0 shows everything.",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 0
+    }
+  },
+  "required": []
+}

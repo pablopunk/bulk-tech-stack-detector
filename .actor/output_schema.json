@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Tech stack",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Tech stack",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "full": {
+      "type": "string",
+      "title": "All fields",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

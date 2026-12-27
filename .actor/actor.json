@@ -1,0 +1,32 @@
+{
+  "actorSpecification": 1,
+  "name": "bulk-tech-stack-detector",
+  "title": "Bulk Website Tech Stack Detector - No API Key",
+  "description": "Returns the technologies each website uses: CMS, ecommerce platform, JavaScript frameworks, analytics, tag managers, CDN, hosting, payment and marketing tools, with versions and confidence. 7,700+ open-source fingerprints, a BuiltWith and Wappalyzer alternative.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "defaultMemoryMbytes": 512,
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Tech stack",
+          "transformation": {
+            "fields": ["url", "statusCode", "technologyCount", "technologyNames", "categories", "error"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "technologyCount": { "label": "Count" },
+              "technologyNames": { "label": "Technologies" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

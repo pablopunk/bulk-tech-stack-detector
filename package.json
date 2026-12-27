@@ -1,0 +1,17 @@
+{
+  "name": "tech-stack-detector",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Bulk website technology detector: CMS, frameworks, analytics, CDN, ecommerce and more, with versions and confidence.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "fetch-fingerprints": "node scripts/fetch-fingerprints.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0",
+    "cheerio": "^1.0.0"
+  }
+}
